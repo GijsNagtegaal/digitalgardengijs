@@ -1,0 +1,75 @@
+body {
+  display: grid;
+  gap: 4rem;
+  margin: 2rem;
+  row-rule:
+    1rem solid #efefef,
+    repeat(2, 2px solid #efefef);
+}
+
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  column-rule: 2px dashed #666;
+}
+
+.home {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3rem;
+}
+
+img {
+  max-width: 100%;
+}
+
+.home > * {
+  flex: 1 1 12.5rem;
+}
+
+.home .greeting {
+  flex-basis: 26.25rem;
+}
+
+.home .note {
+  flex-basis: 22.5rem;
+}
+
+.home {
+  row-rule: 2px solid #999;
+  column-rule: 2px solid #999;
+}
+
+.home {
+  rule: 2px solid #999;
+}
+
+.posts {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3rem;
+  rule: 2px solid #999;
+  rule-inset: overlap-join;
+  rule-visibility-items: around;
+}
+
+.post.feature { grid-column: span 2; }
+
+.post.tall { grid-row: span 2; }
+
+.bio {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+  column-rule-inset: 2.5rem;
+  column-rule: 2px solid #999;
+}
+
+
+.links ul {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem 2.5rem;
+}
