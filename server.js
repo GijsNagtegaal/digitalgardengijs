@@ -12,6 +12,8 @@ import createnotesRoute from './routes/createnotes.js';
 import editRoute from './routes/edit.js';
 import playgardenRoute from './routes/playgarden.js';
 import cssChallengeRoute from './routes/css-challenge.js';
+import variableFonts from './routes/variablefonts.js'
+import variableFonts2 from './routes/variablefonts2.js'
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -37,6 +39,8 @@ app.use(createnotesRoute);
 app.use(editRoute);
 app.use(playgardenRoute);
 app.use(cssChallengeRoute);
+app.use(variableFonts);
+app.use(variableFonts2);
 
 app.listen(PORT, '0.0.0.0', () => {
   console.log(`🚀 Garden is growing at http://localhost:${PORT}`);
