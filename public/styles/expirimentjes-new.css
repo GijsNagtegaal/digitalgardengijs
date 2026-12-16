@@ -73,3 +73,7 @@ img {
   grid-template-columns: repeat(4, 1fr);
   gap: 1.5rem 2.5rem;
 }
+
+@font-face {
+
+}
