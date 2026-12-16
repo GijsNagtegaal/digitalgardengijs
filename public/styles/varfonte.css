@@ -2,25 +2,24 @@
 /* @FONT-FACE */
 /**************/
 
-/* 4x een font aanroepen: Saira Stencil, Kablammo, Plastic en Cheeeze */
 @font-face {
 	font-family: "saira stencil";
-	src:url("fonts/SairaStencil.ttf");
+	src:url("/assets/SairaStencil.ttf");
 }
 
 @font-face {
 	font-family:"kablammo";
-	src:url("fonts/Kablammo.ttf");
+	src:url("/assets/Kablammo.ttf");
 }
 
 @font-face {
 	font-family:"plastic";
-	src:url("fonts/Plastic.woff2") format("woff2");
+	src:url("/assets/Plastic.woff2") format("woff2");
 }
 
 @font-face {
 	font-family:"cheeeze";
-	src:url("fonts/Cheeeze.woff2") format("woff2");
+	src:url("/assets/Cheeeze.woff2") format("woff2");
 }
 
 
@@ -100,9 +99,6 @@ section:nth-of-type(3) {
 		font-family:"plastic";
 		font-weight:150;
 		font-variation-settings:"SRIF" 100;
-
-
-
 		transition:1s;
 
 		&:hover {
@@ -125,7 +121,7 @@ section:nth-of-type(4) {
 	background-color:mediumblue;
 
 	h2 {
-		background-image: url("images/gatenkaas.jpg");
+		background-image: url("/assets/gatenkaas.jpg");
 		background-size:15% auto;
 		background-position:center center;
 		background-clip:text;
